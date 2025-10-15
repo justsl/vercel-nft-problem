@@ -1,0 +1,16 @@
+{
+  "name": "vercel-nft-problem",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@vercel/nft": "^0.30.2",
+    "polyfill-library-a": "npm:polyfill-library@4.8.0",
+    "polyfill-library-b": "npm:polyfill-library@4.8.0"
+  }
+}
